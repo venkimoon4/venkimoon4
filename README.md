@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @venkimoon4
-- ✨ MERN Stack Developer
-- 👀 I’m interested in web devlop's
-- 🌱 I’m currently learning web develop's
+- ✨ Full Stack Developer
+- 👀 I’m interested in fintech & software products
+- 🌱 I’m currently learning to living
 - 💞️ I’m looking to collaborate on front end or back end develop's
 - 📫 How to reach me (venkimoon4@gmail.com)
   
